@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { devtools } from 'zustand/middleware';
-import { Patient, PatientSearchFilters, PaginatedResponse } from '@/types';
+import { Patient, PatientSearchFilters, PaginatedResponse } from '../types';
 
 interface PatientState {
   // Current patient data

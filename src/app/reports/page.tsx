@@ -1,8 +1,7 @@
 'use client';
 
-import { ReportsModule } from '@/components/clinical/ReportsModule';
-import { AppLayout } from '@/components/layout/AppLayout';
-import { Header } from '@/components/layout/Header';
+import { ReportsModule } from '@/features/reports';
+import { AppLayout, Header } from '@/shared';
 
 export default function ReportsPage() {
   return (

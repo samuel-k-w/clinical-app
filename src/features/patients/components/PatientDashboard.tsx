@@ -1,8 +1,8 @@
 'use client';
 
 import { useState } from 'react';
-import { usePatientStore } from '@/store/patientStore';
-import { useDashboardStore } from '@/store/dashboardStore';
+import { usePatientStore } from '../services/patientStore';
+import { useDashboardStore } from '../../dashboard/services/dashboardStore';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';

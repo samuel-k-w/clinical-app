@@ -18,8 +18,8 @@ import {
   Phone,
   Mail
 } from 'lucide-react';
-import { usePatientStore } from '@/store/patientStore';
-import { Patient } from '@/types';
+import { usePatientStore } from '../services/patientStore';
+import { Patient } from '../types';
 
 interface PatientListCategoriesProps {
   onPatientSelect: (patient: Patient) => void;

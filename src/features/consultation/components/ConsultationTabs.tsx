@@ -22,7 +22,7 @@ import {
   Upload,
   User
 } from 'lucide-react';
-import { usePatientStore } from '@/store/patientStore';
+import { usePatientStore } from '../../patients/services/patientStore';
 
 export function ConsultationTabs() {
   const { currentPatient } = usePatientStore();

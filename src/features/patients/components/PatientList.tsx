@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import { useQuery } from '@apollo/client';
 import { GET_PATIENTS } from '@/lib/graphql/queries';
-import { usePatientStore } from '@/store/patientStore';
+import { usePatientStore } from '../services/patientStore';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -23,7 +23,7 @@ import {
   CheckCircle,
   Clock
 } from 'lucide-react';
-import { Patient, PatientSearchFilters } from '@/types';
+import { Patient, PatientSearchFilters } from '../types';
 
 // Mock data for demonstration
 const mockPatients: Patient[] = [

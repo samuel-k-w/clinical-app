@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { devtools } from 'zustand/middleware';
-import { Dashboard, DashboardWidget, User } from '@/types';
+import { Dashboard, DashboardWidget, User } from '../../shared/types';
 
 interface DashboardState {
   // Dashboard data

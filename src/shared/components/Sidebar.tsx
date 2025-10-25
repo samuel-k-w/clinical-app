@@ -20,7 +20,7 @@ import {
   Search,
   Plus
 } from 'lucide-react';
-import { PatientRegistration } from '@/components/clinical/PatientRegistration';
+import { PatientRegistration } from '../../features/patients/components/PatientRegistration';
 
 interface SidebarProps {
   className?: string;

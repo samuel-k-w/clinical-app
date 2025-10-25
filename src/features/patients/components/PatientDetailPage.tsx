@@ -23,8 +23,8 @@ import {
   Printer,
   Share
 } from 'lucide-react';
-import { Patient } from '@/types';
-import { usePatientStore } from '@/store/patientStore';
+import { Patient } from '../types';
+import { usePatientStore } from '../services/patientStore';
 
 interface PatientDetailPageProps {
   patient: Patient;

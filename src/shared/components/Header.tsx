@@ -2,7 +2,7 @@
 
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { PatientRegistration } from '@/components/clinical/PatientRegistration';
+import { PatientRegistration } from '../../features/patients/components/PatientRegistration';
 import { Search, Filter } from 'lucide-react';
 
 interface HeaderProps {

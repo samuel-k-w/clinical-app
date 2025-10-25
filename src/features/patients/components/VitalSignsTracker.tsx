@@ -17,7 +17,7 @@ import {
   Save,
   Plus
 } from 'lucide-react';
-import { VitalSigns } from '@/types';
+import { VitalSigns } from '../types';
 
 interface VitalSignsFormData {
   systolicBP: string;

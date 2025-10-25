@@ -1,7 +1,7 @@
 'use client';
 
 import { Sidebar } from './Sidebar';
-import { ClinicalAlerts } from '@/components/clinical/ClinicalAlerts';
+import { ClinicalAlerts } from '../../features/dashboard/components/ClinicalAlerts';
 
 interface AppLayoutProps {
   children: React.ReactNode;

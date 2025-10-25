@@ -20,8 +20,8 @@ import {
   AlertCircle,
   CheckCircle
 } from 'lucide-react';
-import { usePatientStore } from '@/store/patientStore';
-import { Patient, PatientFormData } from '@/types';
+import { usePatientStore } from '../services/patientStore';
+import { Patient, PatientFormData } from '../types';
 
 export function PatientRegistration() {
   const { addPatient } = usePatientStore();

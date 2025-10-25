@@ -16,7 +16,7 @@ import {
   Bell,
   BellOff
 } from 'lucide-react';
-import { ClinicalAlert } from '@/types';
+import { ClinicalAlert } from '../../shared/types';
 
 export function ClinicalAlerts() {
   const [alerts, setAlerts] = useState<ClinicalAlert[]>([]);

@@ -11,7 +11,7 @@ import {
   ConsultationFormData,
   Form,
   ClinicalAlert
-} from '@/types';
+} from '../types';
 
 interface ConsultationState {
   // Current consultation data

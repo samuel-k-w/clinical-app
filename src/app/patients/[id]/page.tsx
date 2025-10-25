@@ -2,10 +2,9 @@
 
 import { useState, useEffect } from 'react';
 import { useParams, useRouter } from 'next/navigation';
-import { PatientDetailPage } from '@/components/clinical/PatientDetailPage';
-import { Patient } from '@/types';
-import { usePatientStore } from '@/store/patientStore';
-import { AppLayout } from '@/components/layout/AppLayout';
+import { PatientDetailPage, usePatientStore } from '@/features/patients';
+import { Patient } from '@/features/patients/types';
+import { AppLayout } from '@/shared';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import { Button } from '@/components/ui/button';

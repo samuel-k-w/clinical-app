@@ -1,8 +1,7 @@
 'use client';
 
-import { SettingsModule } from '@/components/clinical/SettingsModule';
-import { AppLayout } from '@/components/layout/AppLayout';
-import { Header } from '@/components/layout/Header';
+import { SettingsModule } from '@/features/settings';
+import { AppLayout, Header } from '@/shared';
 
 export default function SettingsPage() {
   return (

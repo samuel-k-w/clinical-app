@@ -1,8 +1,7 @@
 'use client';
 
-import { PatientListCategories } from '@/components/clinical/PatientListCategories';
-import { AppLayout } from '@/components/layout/AppLayout';
-import { Header } from '@/components/layout/Header';
+import { PatientListCategories } from '@/features/patients';
+import { AppLayout, Header } from '@/shared';
 
 export default function PatientsPage() {
   const handlePatientSelect = (patient: any) => {
